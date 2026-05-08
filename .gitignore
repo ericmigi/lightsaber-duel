@@ -1,0 +1,23 @@
+# Pebble build output
+build/
+.lock-waf_*
+*.pyc
+__pycache__/
+
+# Node / Clay
+node_modules/
+package-lock.json
+
+# Temp / scratch
+temp_frames/
+*.log
+
+# Screenshots / preview artifacts
+screenshots/
+screenshot_*.png
+pebble_screenshot_*.png
+preview_*.gif
+frame_*.png
+
+# macOS
+.DS_Store

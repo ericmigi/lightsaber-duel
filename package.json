@@ -1,0 +1,63 @@
+{
+  "name": "starwars-lightsaber-duel",
+  "author": "Eric Migicovsky",
+  "version": "1.0.1",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {
+    "@rebble/clay": "^1.0.8"
+  },
+  "pebble": {
+    "displayName": "Lightsaber Duel",
+    "uuid": "42820506-6334-45ef-91f8-a344d09046c9",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "gabbro",
+      "flint"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "configurable"
+    ],
+    "messageKeys": [
+      "AnimateEvery",
+      "PlaySounds",
+      "Volume"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "raw",
+          "name": "CLASH1",
+          "file": "sounds/clash1.pcm"
+        },
+        {
+          "type": "raw",
+          "name": "CLASH2",
+          "file": "sounds/clash2.pcm"
+        },
+        {
+          "type": "raw",
+          "name": "CLASH3",
+          "file": "sounds/clash3.pcm"
+        },
+        {
+          "type": "raw",
+          "name": "CLASH4",
+          "file": "sounds/clash4.pcm"
+        },
+        {
+          "type": "raw",
+          "name": "CLASH5",
+          "file": "sounds/clash5.pcm"
+        }
+      ]
+    }
+  }
+}
