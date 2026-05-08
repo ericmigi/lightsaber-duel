@@ -30,14 +30,22 @@ This watchface was generated using the `pebble-watchface` skill with these promp
 
 ## Compatibility
 
-| Platform | Display | Status |
-|----------|---------|--------|
-| Emery | Color 200x228 | ✅ Supported |
+| Platform | Display       | Status        |
+|----------|---------------|---------------|
+| Emery    | Color 200x228 | ✅ Supported   |
+| Gabbro   | Color 260x260 | ✅ Supported   |
+| Flint    | B/W 144x168   | ✅ Supported   |
 
 ## Screenshots
 
-### Emery (Pebble Time 2)
-![Emery Screenshot](screenshot_emery.png)
+### Emery
+![Emery](images/screenshot_emery.png)
+
+### Gabbro
+![Gabbro](images/screenshot_gabbro.png)
+
+### Flint
+![Flint](images/screenshot_flint.png)
 
 ## Installation
 
