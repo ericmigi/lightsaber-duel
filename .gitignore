@@ -12,12 +12,13 @@ package-lock.json
 temp_frames/
 *.log
 
-# Screenshots / preview artifacts
-screenshots/
-screenshot_*.png
-pebble_screenshot_*.png
-preview_*.gif
-frame_*.png
+# Screenshots / preview artifacts (only at repo root — README assets in
+# images/ should remain tracked)
+/screenshots/
+/screenshot_*.png
+/pebble_screenshot_*.png
+/preview_*.gif
+/frame_*.png
 
 # macOS
 .DS_Store
